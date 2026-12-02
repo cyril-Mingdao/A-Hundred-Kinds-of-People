@@ -221,6 +221,7 @@ html, body { margin: 0; padding: 0; height: 100%; background: var(--bg); color: 
   #screen-game .explain-box { margin-top: 6px; padding: 10px 14px; }
 }
 </style>
+<!--FAVICON--><link rel="icon" type="image/png" sizes="192x192" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><!--/FAVICON-->
 </head>
 <body>
 <div class="app">
@@ -527,7 +528,7 @@ buildCountGrid();
 </script>
 <!--THEMEQR-->
 <!-- 全螢幕鈕（按一下進入、再按一下解除）＋QR code 鈕（點了全螢幕顯示本網頁 QR code，再點一下畫面或 Esc 關閉）；按鈕自動避開畫面上的物件。© 2026 詹宗龍（臺中明道中學） -->
-<style>#tqr{position:fixed;left:-9999px;top:0;z-index:2147483000;display:flex;gap:6px;margin:0;padding:0;pointer-events:none}
+<style>#tqr{position:fixed;left:-9999px;top:0;right:auto;bottom:auto;z-index:2147483000;display:flex;gap:6px;margin:0;padding:0;pointer-events:none}
 #tqr.col{flex-direction:column}
 #tqr button{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;height:40px;margin:0;background:#111;color:#fff;border:2px solid #FFD400;border-radius:10px;font:700 16px/1 "Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif;padding:0 12px;cursor:pointer;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.25);-webkit-tap-highlight-color:transparent}
 #tqr .qi{width:20px;height:20px;color:#FFD400;flex:none}
@@ -547,7 +548,7 @@ buildCountGrid();
 #tqrbar{flex:0 0 auto;display:flex;justify-content:flex-end;background:#111;padding:6px 8px;border-bottom:2px solid #FFD400;margin:0;box-sizing:border-box;width:100%}
 #tqrbar #tqr{position:static}
 @media print{#tqrbar,#tqr,#tqrfull{display:none!important}}</style>
-<div id="tqr"><button type="button" id="tqrf" title="全螢幕" aria-label="全螢幕"><svg class="qi en" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2.5H5.5V10H3zm11 0h7v7h-2.5V5.5H14zM3 14h2.5v4.5H10V21H3zm15.5 0H21v7h-7v-2.5h4.5z"/></svg><svg class="qi ex" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.5 3H10v7H3V7.5h4.5zM14 3h2.5v4.5H21V10h-7zM3 14h7v7H7.5v-4.5H3zm11 0h7v2.5h-4.5V21H14z"/></svg><span>全螢幕</span></button><button type="button" id="tqrb" title="全螢幕顯示本網頁 QR code" aria-label="全螢幕顯示本網頁 QR code"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm8-2h3v3h-3zm3 3h3v3h-3zm3-3h2v3h-2zm-6 6h3v2h-3zm5 0h3v2h-3z"/></svg><span>QR code</span></button></div>
+<div id="tqr" data-pref="br:0"><button type="button" id="tqrf" title="全螢幕" aria-label="全螢幕"><svg class="qi en" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2.5H5.5V10H3zm11 0h7v7h-2.5V5.5H14zM3 14h2.5v4.5H10V21H3zm15.5 0H21v7h-7v-2.5h4.5z"/></svg><svg class="qi ex" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.5 3H10v7H3V7.5h4.5zM14 3h2.5v4.5H21V10h-7zM3 14h7v7H7.5v-4.5H3zm11 0h7v2.5h-4.5V21H14z"/></svg><span>全螢幕</span></button><button type="button" id="tqrb" title="全螢幕顯示本網頁 QR code" aria-label="全螢幕顯示本網頁 QR code"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm8-2h3v3h-3zm3 3h3v3h-3zm3-3h2v3h-2zm-6 6h3v2h-3zm5 0h3v2h-3z"/></svg><span>QR code</span></button></div>
 <div id="tqrfull" hidden title="點一下關閉"><div class="qrimg"><svg viewBox="0 0 43 43" role="img" aria-label="本課講義 QR code：台語百樣人大挑戰"><rect width="43" height="43" fill="#fff"/><path fill="#000" shape-rendering="crispEdges" d="M11 1h1v1h-1zM13 1h1v1h-1zM16 1h4v1h-4zM23 1h2v1h-2zM27 1h1v1h-1zM30 1h1v1h-1zM12 2h3v1h-3zM16 2h4v1h-4zM25 2h1v1h-1zM29 2h1v1h-1zM32 2h2v1h-2zM9 3h1v1h-1zM11 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM20 3h1v1h-1zM22 3h6v1h-6zM29 3h1v1h-1zM32 3h2v1h-2zM9 4h1v1h-1zM12 4h1v1h-1zM14 4h4v1h-4zM24 4h1v1h-1zM27 4h4v1h-4zM33 4h1v1h-1zM10 5h3v1h-3zM15 5h2v1h-2zM19 5h1v1h-1zM22 5h3v1h-3zM27 5h1v1h-1zM30 5h3v1h-3zM10 6h3v1h-3zM14 6h1v1h-1zM16 6h1v1h-1zM19 6h2v1h-2zM22 6h1v1h-1zM24 6h2v1h-2zM27 6h1v1h-1zM29 6h1v1h-1zM31 6h1v1h-1zM33 6h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM29 7h1v1h-1zM31 7h1v1h-1zM33 7h1v1h-1zM10 8h1v1h-1zM15 8h1v1h-1zM17 8h4v1h-4zM23 8h3v1h-3zM28 8h1v1h-1zM4 9h2v1h-2zM7 9h2v1h-2zM10 9h1v1h-1zM12 9h1v1h-1zM19 9h4v1h-4zM26 9h5v1h-5zM32 9h1v1h-1zM38 9h2v1h-2zM3 10h4v1h-4zM8 10h1v1h-1zM10 10h1v1h-1zM16 10h2v1h-2zM19 10h2v1h-2zM25 10h6v1h-6zM32 10h1v1h-1zM35 10h3v1h-3zM1 11h2v1h-2zM6 11h4v1h-4zM11 11h1v1h-1zM16 11h1v1h-1zM22 11h1v1h-1zM26 11h1v1h-1zM28 11h1v1h-1zM30 11h2v1h-2zM35 11h1v1h-1zM37 11h1v1h-1zM39 11h1v1h-1zM1 12h1v1h-1zM3 12h2v1h-2zM10 12h2v1h-2zM13 12h1v1h-1zM15 12h2v1h-2zM18 12h1v1h-1zM20 12h4v1h-4zM25 12h1v1h-1zM27 12h1v1h-1zM30 12h1v1h-1zM32 12h3v1h-3zM38 12h1v1h-1zM4 13h4v1h-4zM9 13h1v1h-1zM14 13h2v1h-2zM19 13h3v1h-3zM25 13h3v1h-3zM29 13h1v1h-1zM33 13h1v1h-1zM35 13h2v1h-2zM1 14h4v1h-4zM6 14h1v1h-1zM10 14h1v1h-1zM12 14h6v1h-6zM19 14h1v1h-1zM21 14h2v1h-2zM25 14h1v1h-1zM28 14h1v1h-1zM35 14h4v1h-4zM41 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h3v1h-3zM16 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM22 15h2v1h-2zM25 15h1v1h-1zM28 15h1v1h-1zM30 15h3v1h-3zM34 15h2v1h-2zM37 15h1v1h-1zM41 15h1v1h-1zM1 16h6v1h-6zM12 16h4v1h-4zM19 16h1v1h-1zM21 16h2v1h-2zM25 16h3v1h-3zM31 16h1v1h-1zM33 16h2v1h-2zM36 16h6v1h-6zM1 17h1v1h-1zM6 17h4v1h-4zM13 17h3v1h-3zM19 17h1v1h-1zM21 17h2v1h-2zM25 17h4v1h-4zM33 17h2v1h-2zM40 17h2v1h-2zM4 18h2v1h-2zM9 18h1v1h-1zM14 18h1v1h-1zM19 18h2v1h-2zM22 18h1v1h-1zM24 18h4v1h-4zM31 18h4v1h-4zM37 18h3v1h-3zM1 19h2v1h-2zM5 19h1v1h-1zM7 19h1v1h-1zM9 19h4v1h-4zM14 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM32 19h6v1h-6zM41 19h1v1h-1zM1 20h2v1h-2zM4 20h3v1h-3zM8 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM16 20h1v1h-1zM18 20h4v1h-4zM29 20h1v1h-1zM34 20h1v1h-1zM37 20h4v1h-4zM1 21h1v1h-1zM3 21h1v1h-1zM7 21h1v1h-1zM10 21h3v1h-3zM16 21h2v1h-2zM21 21h1v1h-1zM23 21h1v1h-1zM26 21h1v1h-1zM29 21h2v1h-2zM35 21h1v1h-1zM38 21h2v1h-2zM1 22h4v1h-4zM6 22h1v1h-1zM10 22h1v1h-1zM13 22h4v1h-4zM18 22h1v1h-1zM20 22h3v1h-3zM25 22h2v1h-2zM28 22h1v1h-1zM30 22h1v1h-1zM32 22h1v1h-1zM36 22h4v1h-4zM5 23h4v1h-4zM11 23h1v1h-1zM14 23h2v1h-2zM19 23h1v1h-1zM21 23h1v1h-1zM24 23h1v1h-1zM26 23h1v1h-1zM28 23h4v1h-4zM33 23h3v1h-3zM37 23h1v1h-1zM39 23h1v1h-1zM4 24h2v1h-2zM8 24h1v1h-1zM12 24h3v1h-3zM17 24h1v1h-1zM19 24h2v1h-2zM23 24h5v1h-5zM30 24h1v1h-1zM32 24h2v1h-2zM35 24h1v1h-1zM38 24h1v1h-1zM1 25h3v1h-3zM5 25h4v1h-4zM10 25h1v1h-1zM13 25h1v1h-1zM17 25h2v1h-2zM21 25h3v1h-3zM25 25h2v1h-2zM28 25h2v1h-2zM33 25h1v1h-1zM35 25h2v1h-2zM40 25h1v1h-1zM4 26h3v1h-3zM9 26h1v1h-1zM12 26h1v1h-1zM14 26h3v1h-3zM18 26h3v1h-3zM25 26h1v1h-1zM27 26h3v1h-3zM33 26h3v1h-3zM37 26h1v1h-1zM39 26h1v1h-1zM41 26h1v1h-1zM2 27h2v1h-2zM5 27h5v1h-5zM11 27h5v1h-5zM18 27h1v1h-1zM28 27h1v1h-1zM32 27h2v1h-2zM35 27h4v1h-4zM41 27h1v1h-1zM2 28h4v1h-4zM9 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM29 28h1v1h-1zM31 28h2v1h-2zM37 28h5v1h-5zM1 29h4v1h-4zM7 29h1v1h-1zM9 29h2v1h-2zM12 29h1v1h-1zM14 29h5v1h-5zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h3v1h-3zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM38 29h1v1h-1zM40 29h2v1h-2zM1 30h1v1h-1zM3 30h1v1h-1zM5 30h2v1h-2zM10 30h1v1h-1zM13 30h7v1h-7zM21 30h1v1h-1zM25 30h4v1h-4zM30 30h2v1h-2zM33 30h1v1h-1zM37 30h3v1h-3zM1 31h2v1h-2zM4 31h1v1h-1zM7 31h2v1h-2zM10 31h2v1h-2zM15 31h1v1h-1zM17 31h1v1h-1zM23 31h1v1h-1zM25 31h1v1h-1zM28 31h3v1h-3zM32 31h1v1h-1zM34 31h1v1h-1zM38 31h1v1h-1zM41 31h1v1h-1zM1 32h3v1h-3zM6 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM12 32h3v1h-3zM16 32h1v1h-1zM20 32h4v1h-4zM25 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM32 32h1v1h-1zM35 32h3v1h-3zM39 32h1v1h-1zM41 32h1v1h-1zM1 33h10v1h-10zM12 33h2v1h-2zM15 33h3v1h-3zM21 33h1v1h-1zM23 33h2v1h-2zM26 33h1v1h-1zM29 33h2v1h-2zM33 33h7v1h-7zM9 34h1v1h-1zM15 34h1v1h-1zM17 34h2v1h-2zM21 34h1v1h-1zM24 34h1v1h-1zM26 34h4v1h-4zM31 34h1v1h-1zM33 34h1v1h-1zM37 34h2v1h-2zM9 35h2v1h-2zM12 35h2v1h-2zM15 35h3v1h-3zM22 35h2v1h-2zM25 35h4v1h-4zM30 35h4v1h-4zM35 35h1v1h-1zM37 35h2v1h-2zM11 36h1v1h-1zM13 36h5v1h-5zM19 36h1v1h-1zM21 36h1v1h-1zM24 36h4v1h-4zM30 36h4v1h-4zM37 36h2v1h-2zM40 36h2v1h-2zM9 37h7v1h-7zM18 37h3v1h-3zM22 37h1v1h-1zM24 37h1v1h-1zM28 37h1v1h-1zM32 37h8v1h-8zM9 38h1v1h-1zM12 38h2v1h-2zM15 38h1v1h-1zM18 38h2v1h-2zM21 38h3v1h-3zM25 38h1v1h-1zM27 38h3v1h-3zM31 38h1v1h-1zM33 38h1v1h-1zM36 38h1v1h-1zM38 38h4v1h-4zM13 39h3v1h-3zM18 39h1v1h-1zM24 39h2v1h-2zM28 39h4v1h-4zM34 39h1v1h-1zM36 39h2v1h-2zM39 39h3v1h-3zM14 40h1v1h-1zM16 40h1v1h-1zM18 40h1v1h-1zM21 40h3v1h-3zM25 40h3v1h-3zM29 40h1v1h-1zM31 40h1v1h-1zM34 40h1v1h-1zM37 40h1v1h-1zM39 40h1v1h-1zM41 40h1v1h-1zM11 41h2v1h-2zM17 41h2v1h-2zM22 41h1v1h-1zM33 41h1v1h-1zM35 41h1v1h-1zM37 41h1v1h-1z"/><path fill="#000" fill-rule="evenodd" d="M3.2 1h2.6a2.2 2.2 0 0 1 2.2 2.2v2.6a2.2 2.2 0 0 1 -2.2 2.2h-2.6a2.2 2.2 0 0 1 -2.2 -2.2v-2.6a2.2 2.2 0 0 1 2.2 -2.2zM3.4 2h2.2a1.4 1.4 0 0 1 1.4 1.4v2.2a1.4 1.4 0 0 1 -1.4 1.4h-2.2a1.4 1.4 0 0 1 -1.4 -1.4v-2.2a1.4 1.4 0 0 1 1.4 -1.4zM3.9 3h1.2a0.9 0.9 0 0 1 0.9 0.9v1.2a0.9 0.9 0 0 1 -0.9 0.9h-1.2a0.9 0.9 0 0 1 -0.9 -0.9v-1.2a0.9 0.9 0 0 1 0.9 -0.9zM37.2 1h2.6a2.2 2.2 0 0 1 2.2 2.2v2.6a2.2 2.2 0 0 1 -2.2 2.2h-2.6a2.2 2.2 0 0 1 -2.2 -2.2v-2.6a2.2 2.2 0 0 1 2.2 -2.2zM37.4 2h2.2a1.4 1.4 0 0 1 1.4 1.4v2.2a1.4 1.4 0 0 1 -1.4 1.4h-2.2a1.4 1.4 0 0 1 -1.4 -1.4v-2.2a1.4 1.4 0 0 1 1.4 -1.4zM37.9 3h1.2a0.9 0.9 0 0 1 0.9 0.9v1.2a0.9 0.9 0 0 1 -0.9 0.9h-1.2a0.9 0.9 0 0 1 -0.9 -0.9v-1.2a0.9 0.9 0 0 1 0.9 -0.9zM3.2 35h2.6a2.2 2.2 0 0 1 2.2 2.2v2.6a2.2 2.2 0 0 1 -2.2 2.2h-2.6a2.2 2.2 0 0 1 -2.2 -2.2v-2.6a2.2 2.2 0 0 1 2.2 -2.2zM3.4 36h2.2a1.4 1.4 0 0 1 1.4 1.4v2.2a1.4 1.4 0 0 1 -1.4 1.4h-2.2a1.4 1.4 0 0 1 -1.4 -1.4v-2.2a1.4 1.4 0 0 1 1.4 -1.4zM3.9 37h1.2a0.9 0.9 0 0 1 0.9 0.9v1.2a0.9 0.9 0 0 1 -0.9 0.9h-1.2a0.9 0.9 0 0 1 -0.9 -0.9v-1.2a0.9 0.9 0 0 1 0.9 -0.9z"/><text text-anchor="middle" dominant-baseline="central" font-family='"Microsoft JhengHei","PingFang TC","Noto Sans TC","IansuiHak",sans-serif' font-weight="700" font-size="4.30" fill="#FF0033" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" paint-order="stroke"><tspan x="21.5" y="21.50">台語百樣人大挑戰</tspan></text></svg></div><div class="qrft"><div class="qrh">點一下畫面關閉</div><div class="qrc">© 2026 詹宗龍（臺中明道中學）</div></div></div>
 <script>(function(){
 var d=document,g=d.getElementById('tqr'),b=d.getElementById('tqrb'),fb=d.getElementById('tqrf'),f=d.getElementById('tqrfull');if(!g||!b||!f)return;
@@ -558,14 +559,14 @@ function fsExit(){var x=d.exitFullscreen||d.webkitExitFullscreen;if(x&&fsEl()){v
 if(!(de.requestFullscreen||de.webkitRequestFullscreen))fb.parentNode.removeChild(fb);
 function stop(e){e.stopPropagation();}
 ['pointerdown','pointerup','mousedown','mouseup','touchstart','touchend','dblclick','click'].forEach(function(t){g.addEventListener(t,stop);f.addEventListener(t,stop);});
-function close(){if(f.hidden)return;f.hidden=true;if(fs)fsExit();fs=false;sched();}
+function close(){if(f.hidden)return;f.hidden=true;if(fs)fsExit();fs=false;}
 b.addEventListener('click',function(e){e.preventDefault();b.blur();f.hidden=false;
   if(!fsEl())fsReq().then(function(){fs=true;}).catch(function(){});});
 fb.addEventListener('click',function(e){e.preventDefault();fb.blur();if(fsEl())fsExit();else fsReq().catch(function(){});});
 f.addEventListener('click',close);
 d.addEventListener('keydown',function(e){if(!f.hidden&&e.key==='Escape'){e.stopPropagation();close();}},true);
 function fsc(){var on=!!fsEl(),t=on?'離開全螢幕':'全螢幕';fb.classList.toggle('on',on);fb.title=t;fb.setAttribute('aria-label',t);
-  if(!on&&fs){fs=false;f.hidden=true;}sched();}
+  if(!on&&fs){fs=false;f.hidden=true;}}
 d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenchange',fsc);
 var OBJ=/^(IMG|SVG|CANVAS|VIDEO|AUDIO|BUTTON|INPUT|SELECT|TEXTAREA|IFRAME|OBJECT|EMBED|PROGRESS|METER|LABEL)$/;
 function boxy(cs){var bg=cs.backgroundColor,bi=cs.backgroundImage;
@@ -635,24 +636,38 @@ function stripSpot(){var vw=innerWidth,all=d.body.getElementsByTagName('*');   /
     if(r.top<=2&&r.top>=-2&&r.width>=vw*0.6&&r.height>=20&&r.height<=120){var pc=getComputedStyle(el.parentNode);
       if(/flex/.test(pc.display)&&/^column/.test(pc.flexDirection))return [el.parentNode,el.nextSibling];}}
   return de.scrollHeight>innerHeight+20?[d.body,d.body.firstChild]:null;}
-function strip(sp){bar=d.createElement('div');bar.id='tqrbar';sp[0].insertBefore(bar,sp[1]);bar.appendChild(g);g.className='ico';g.style.left=g.style.top='';barW=innerWidth;}
+function strip(sp){bar=d.createElement('div');bar.id='tqrbar';sp[0].insertBefore(bar,sp[1]);bar.appendChild(g);g.className='ico';g.style.left=g.style.top=g.style.right=g.style.bottom='';barW=innerWidth;}
 function unstrip(){d.body.appendChild(g);bar.parentNode&&bar.parentNode.removeChild(bar);bar=null;}
 function place(){busy=false;if(!f.hidden)return;
   if(bar){if(innerWidth===barW)return;unstrip();}   // 頁首橫條模式：只在視窗寬度改變時重新判斷
-  var R=layers();
+  var R=layers(),PREF=(g.getAttribute('data-pref')||'').split(',').filter(Boolean),AN=['tr','tl','br','bl','tc','bc','ml','mr'];
+  for(var q=0;q<PREF.length;q++){var pp=PREF[q].split(':'),pm=+(pp[1]||0),ai=AN.indexOf(pp[0]);if(ai<0)continue;mode(pm);   // 指定位置：該頁所有畫面都不會擋到東西
+    var C0=cands(g.offsetWidth,g.offsetHeight)[ai];if(free(C0[0],C0[1],g.offsetWidth,g.offsetHeight,R)){pos=[C0[0],C0[1],pm];set(C0[0],C0[1]);return;}}
   for(var m=0;m<MODES.length;m++){mode(m);var w=g.offsetWidth,h=g.offsetHeight;
     if(pos&&pos[2]===m&&free(pos[0],pos[1],w,h,R)){set(pos[0],pos[1]);return;}
     var C=cands(w,h);for(var i=0;i<C.length;i++)if(free(C[i][0],C[i][1],w,h,R)){pos=[C[i][0],C[i][1],m];set(pos[0],pos[1]);return;}}
   var sp=stripSpot();if(sp){pos=null;strip(sp);return;}   // 畫面沒有空位 → 在標題列下方插一條按鈕列（內容讓出空間，不蓋住任何東西）
   pos=null;mode(0);g.style.visibility='hidden';g.setAttribute('data-crowded','1');}   // 真的沒空位（例如整頁彈出視窗）→ 暫時隱藏，畫面變化後再出現
-function set(x,y){g.removeAttribute('data-crowded');g.style.visibility='';var l=Math.round(x)+'px',t=Math.round(y)+'px';if(g.style.left!==l)g.style.left=l;if(g.style.top!==t)g.style.top=t;}
-function sched(){if(busy)return;busy=true;setTimeout(function(){requestAnimationFrame(place);},150);}
+function set(x,y){g.removeAttribute('data-crowded');g.style.visibility='';   // 以最近的角落為錨點（right／bottom），視窗縮放時不會漂移
+  var w=g.offsetWidth,h=g.offsetHeight,vw=innerWidth,vh=innerHeight,st=g.style;
+  if(x+w/2>vw/2){st.left='auto';st.right=Math.round(vw-x-w)+'px';}else{st.right='auto';st.left=Math.round(x)+'px';}
+  if(y+h/2>vh/2){st.top='auto';st.bottom=Math.round(vh-y-h)+'px';}else{st.bottom='auto';st.top=Math.round(y)+'px';}}
+// 2026-12-02 老師指定：按鈕固定不跳動——只在網頁剛載入的前幾秒（版面還在長）與視窗大小改變時決定位置，之後換題、翻頁、捲動都不移動
+var lock=false,rz=0;
+function sched(){if(busy||lock)return;busy=true;setTimeout(function(){requestAnimationFrame(place);},150);}
+function settle(ms){lock=false;sched();clearTimeout(rz);rz=setTimeout(function(){place();lock=true;},ms);}
 window.__tqrPlace=place;
-new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var t=ms[i].target;if(t!==g&&t!==f&&!g.contains(t)&&!f.contains(t)){sched();return;}}})
-  .observe(d.body,{childList:true,subtree:true,attributes:true,characterData:true});
-addEventListener('resize',sched);addEventListener('scroll',sched,true);addEventListener('load',sched);
-d.addEventListener('animationend',sched,true);d.addEventListener('transitionend',sched,true);
-if(d.fonts&&d.fonts.ready)d.fonts.ready.then(sched);sched();
+window.__tqrAnchors=function(){var Z=layers(),AN=['tr','tl','br','bl','tc','bc','ml','mr'],o={},keep=g.className;   // 離線分析用
+  for(var m=0;m<2;m++){mode(m);var w=g.offsetWidth,h=g.offsetHeight,C=cands(w,h);o[m]=AN.filter(function(n,i){return free(C[i][0],C[i][1],w,h,Z);});}
+  g.className=keep;return o;};
+var mo=new MutationObserver(function(ms){if(lock)return;for(var i=0;i<ms.length;i++){var t=ms[i].target;if(t!==g&&t!==f&&!g.contains(t)&&!f.contains(t)){sched();return;}}});
+mo.observe(d.body,{childList:true,subtree:true,attributes:true,characterData:true});
+var lw=innerWidth,lh=innerHeight;
+addEventListener('resize',function(){if(innerWidth===lw&&innerHeight===lh)return;lw=innerWidth;lh=innerHeight;settle(600);});
+addEventListener('load',function(){settle(1500);});
+if(d.fonts&&d.fonts.ready)d.fonts.ready.then(sched);
+['pointerdown','keydown','wheel','touchstart'].forEach(function(t){d.addEventListener(t,function(){if(!lock){clearTimeout(rz);lock=true;}},true);});   // 使用者一開始操作就鎖定
+settle(3000);
 })();</script>
 <!--/THEMEQR-->
 </body>
